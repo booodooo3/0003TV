@@ -5,7 +5,7 @@
       "type": "movie",
       "title": "Big Buck Bunny (2008)",
       "description": "A gentle rabbit faces a gang of mischievous woodland animals.",
-      "credit": "2008 Blender Foundation / bigbuckbunny.org — CC BY 3.0",
+      "credit": "2008 Blender Foundation / bigbuckbunny.org — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/",
       "url": "https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4",
       "poster": "https://archive.org/services/img/BigBuckBunny_328"
     },
@@ -14,7 +14,7 @@
       "type": "movie",
       "title": "Sintel (2010)",
       "description": "A young traveler searches for her lost dragon.",
-      "credit": "2010 Blender Foundation / durian.blender.org — CC BY 3.0",
+      "credit": "2010 Blender Foundation / durian.blender.org — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/",
       "url": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4",
       "poster": "https://archive.org/services/img/Sintel"
     },
@@ -23,7 +23,7 @@
       "type": "movie",
       "title": "Tears of Steel (2012)",
       "description": "A science-fiction short about a group trying to save Amsterdam from robots.",
-      "credit": "2012 Blender Foundation / mango.blender.org — CC BY 3.0",
+      "credit": "2012 Blender Foundation / mango.blender.org — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/",
       "url": "https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4",
       "poster": "https://archive.org/services/img/Tears-of-Steel"
     },
@@ -32,9 +32,67 @@
       "type": "movie",
       "title": "Elephants Dream (2006)",
       "description": "Two characters explore a strange mechanical world.",
-      "credit": "2006 Blender Foundation and Netherlands Media Art Institute / orange.blender.org — CC BY 2.5",
+      "credit": "2006 Blender Foundation and Netherlands Media Art Institute / orange.blender.org — CC BY 2.5 — https://creativecommons.org/licenses/by/2.5/",
       "url": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4",
       "poster": "https://archive.org/services/img/ElephantsDream"
+    },
+    {
+      "id": "spring",
+      "type": "movie",
+      "title": "Spring (2019)",
+      "description": "A shepherd girl and her dog face ancient spirits.",
+      "credit": "Andy Goralczyk / Blender Foundation — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm — video unchanged; preview frame.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Spring_-_Blender_Open_Movie.webm/960px--Spring_-_Blender_Open_Movie.webm.jpg"
+    },
+    {
+      "id": "coffee-run",
+      "type": "movie",
+      "title": "Coffee Run (2020)",
+      "description": "An animated short about a hectic coffee-fueled journey.",
+      "credit": "Blender Foundation — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm — video unchanged; preview frame.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/960px--Coffee_Run_-_Blender_Open_Movie-full_movie.webm.jpg"
+    },
+    {
+      "id": "wing-it",
+      "type": "movie",
+      "title": "WING IT! (2023)",
+      "description": "An animated comedy about an unexpected adventure.",
+      "credit": "Blender Studio — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — https://commons.wikimedia.org/wiki/File:WING_IT%21_-_Blender_Open_Movie-full_movie.webm — video unchanged; preview frame.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm/960px--WING_IT%21_-_Blender_Open_Movie-full_movie.webm.jpg"
+    },
+    {
+      "id": "caminandes",
+      "type": "series",
+      "title": "Caminandes (2013–2016)",
+      "description": "Three animated adventures of Koro the llama, grouped as Season 1 for this catalog.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/960px--Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.jpg",
+      "credit": "Llama Drama: Pablo Vazquez, Beorn Leonard, Francesco Siddi; music Jan Morgenstern, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ — https://commons.wikimedia.org/wiki/File:Caminandes-_Llama_Drama_-_Short_Movie.ogv (Wikimedia VP9 transcode) | Gran Dillama: caminandes.com / Pablo Vazquez, Beorn Leonard, Francesco Siddi; music Jan Morgenstern, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ — https://commons.wikimedia.org/wiki/File:Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm | Llamigos: Blender / Pablo Vazquez, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ — https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm",
+      "episodes": [
+        {
+          "id": "caminandes-1",
+          "title": "Llama Drama",
+          "season": 1,
+          "episode": 1,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/Caminandes-_Llama_Drama_-_Short_Movie.ogv.480p.vp9.webm"
+        },
+        {
+          "id": "caminandes-2",
+          "title": "Gran Dillama",
+          "season": 1,
+          "episode": 2,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm"
+        },
+        {
+          "id": "caminandes-3",
+          "title": "Llamigos",
+          "season": 1,
+          "episode": 3,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm"
+        }
+      ]
     }
   ]
 }
