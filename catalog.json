@@ -135,6 +135,78 @@
         "Comedy",
         "Adventure"
       ]
+    },
+    {
+      "id": "the-general-1926",
+      "type": "movie",
+      "title": "The General (1926)",
+      "description": "A railway engineer races to recover his stolen locomotive during the American Civil War.",
+      "credit": "Buster Keaton and Clyde Bruckman. Original 1926 film: public domain in the US; archive copy listed by Wikimedia Commons as public domain. https://commons.wikimedia.org/wiki/File:The_General_1926_720p.webm",
+      "url": "https://archive.org/download/TheGeneral1926/The_General_1926_720p.mp4",
+      "poster": "https://archive.org/services/img/TheGeneral1926",
+      "year": 1926,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "War"
+      ]
+    },
+    {
+      "id": "phantom-of-the-opera-1925",
+      "type": "movie",
+      "title": "The Phantom of the Opera (1925)",
+      "description": "A mysterious figure beneath the Paris Opera becomes obsessed with a young singer.",
+      "credit": "Universal Pictures / Rupert Julian. Original 1925 film: public domain in the US. Archive edition: https://archive.org/details/ThePhantomoftheOpera",
+      "url": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+      "poster": "https://archive.org/services/img/ThePhantomoftheOpera",
+      "year": 1925,
+      "genres": [
+        "Horror",
+        "Drama"
+      ]
+    },
+    {
+      "id": "iron-mask-1929",
+      "type": "movie",
+      "title": "The Iron Mask (1929)",
+      "description": "D’Artagnan and the Musketeers confront a conspiracy involving the French throne.",
+      "credit": "Douglas Fairbanks / Allan Dwan. Original 1929 film: public domain in the US. Archive edition: https://archive.org/details/iron_mask",
+      "url": "https://archive.org/download/iron_mask/iron_mask_512kb.mp4",
+      "poster": "https://archive.org/services/img/iron_mask",
+      "year": 1929,
+      "genres": [
+        "Adventure",
+        "Drama"
+      ]
+    },
+    {
+      "id": "nosferatu-1922",
+      "type": "movie",
+      "title": "Nosferatu (1922)",
+      "description": "A mysterious count brings a dark curse to a small town.",
+      "credit": "F. W. Murnau / Prana Film. Original 1922 film: public domain in the US. Archive edition: https://archive.org/details/nosferatu-1922_202504",
+      "url": "https://archive.org/download/nosferatu-1922_202504/Nosferatu%20%281922%29.mp4",
+      "poster": "https://archive.org/services/img/nosferatu-1922_202504",
+      "year": 1922,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "sita-sings-the-blues",
+      "type": "movie",
+      "title": "Sita Sings the Blues (2008)",
+      "description": "An animated musical interweaving a personal story with the Ramayana.",
+      "credit": "Nina Paley. CC0 dedication by filmmaker: https://www.sitasingstheblues.com/ • Direct MP4 published by filmmaker: https://ninapaley.com/2010/02/02/sita-for-the-iphone/",
+      "url": "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_medium.mp4",
+      "poster": "https://archive.org/services/img/Sita_Sings_the_Blues",
+      "year": 2008,
+      "genres": [
+        "Animation",
+        "Musical",
+        "Drama"
+      ]
     }
   ]
 }
