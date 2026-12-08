@@ -1,17 +1,21 @@
 {
   "items": [
     {
-      "id": "movie-001",
-      "type": "movie",
+      "id": "697319b946ae48dca414528448b8d277",
       "title": "The Man with the Bag (2026)",
       "description": "Arabic Subtitles",
       "credit": "",
-      "url": "http://192.168.8.74:8765/media/REPLACE_WITH_MOVIE_ID/video.mp4",
-      "poster": "https://raw.githubusercontent.com/booodooo3/0003TV/main/poster.webp",
       "year": 2026,
-      "genres": [
-        "Action",
-        "Comedy"
+      "genres": [],
+      "type": "movie",
+      "url": "http://192.168.8.74:8765/media/697319b946ae48dca414528448b8d277/video.mp4",
+      "poster": "http://192.168.8.74:8765/media/697319b946ae48dca414528448b8d277/poster.jpg",
+      "subtitles": [
+        {
+          "language": "ar",
+          "label": "Arabic",
+          "url": "http://192.168.8.74:8765/media/697319b946ae48dca414528448b8d277/subtitle.vtt"
+        }
       ]
     }
   ]
