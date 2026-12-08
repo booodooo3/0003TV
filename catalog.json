@@ -207,6 +207,70 @@
         "Musical",
         "Drama"
       ]
+    },
+    {
+      "id": "star-wreck-2005",
+      "type": "movie",
+      "title": "Star Wreck: In the Pirkinning (2005)",
+      "description": "A stranded space captain tries to reshape history in this Finnish science-fiction parody.",
+      "credit": "Timo Vuorensola / Samuli Torssonen. Original net release: CC BY-NC-ND; https://wiki.creativecommons.org/Star_Wreck . Unedited archive copy: https://archive.org/details/StarWreckInThePirkining",
+      "url": "https://archive.org/download/StarWreckInThePirkining/StarWreck.mp4",
+      "poster": "https://archive.org/services/img/StarWreckInThePirkining",
+      "year": 2005,
+      "genres": [
+        "Science Fiction",
+        "Comedy",
+        "Adventure"
+      ],
+      "language": "Finnish"
+    },
+    {
+      "id": "good-copy-bad-copy",
+      "type": "movie",
+      "title": "Good Copy, Bad Copy (2007)",
+      "description": "A documentary examining the relationship between copyright, technology and music culture.",
+      "credit": "Andreas Johnsen, Ralf Christensen, Henrik Moltke / Rosforth. CC BY-NC 3.0 https://creativecommons.org/licenses/by-nc/3.0/ . https://archive.org/details/Good_Copy_Bad_Copy-film",
+      "url": "https://archive.org/download/Good_Copy_Bad_Copy-film/GCBC_SCR.XviD_512kb.mp4",
+      "poster": "https://archive.org/services/img/Good_Copy_Bad_Copy-film",
+      "year": 2007,
+      "genres": [
+        "Documentary",
+        "Technology",
+        "Music"
+      ],
+      "language": "English"
+    },
+    {
+      "id": "internets-own-boy",
+      "type": "movie",
+      "title": "The Internet’s Own Boy (2014)",
+      "description": "A documentary about programmer and internet activist Aaron Swartz.",
+      "credit": "Brian Knappenberger / Luminant Media. CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/ . Unedited film.",
+      "url": "https://archive.org/download/TheInternetsOwnBoyTheStoryofAaronSwartzHD/The%2bInternet%27s%2bOwn%2bBoy_%2bThe%2bStory%2bof%2bAaron%2bSwartz-HD.mp4",
+      "poster": "https://archive.org/services/img/TheInternetsOwnBoyTheStoryofAaronSwartzHD",
+      "year": 2014,
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Technology"
+      ],
+      "language": "English"
+    },
+    {
+      "id": "nasa-hubble-2022",
+      "type": "movie",
+      "title": "Hubble: Incredible Discovery Machine (2022)",
+      "description": "NASA explores the scientific discoveries and servicing missions of the Hubble Space Telescope.",
+      "credit": "NASA Goddard Space Flight Center / Paul Morris. Official downloadable master; third-party music and footage credited on source page: https://science.nasa.gov/svs/nasas-incredible-discovery-machine-the-story-of-the-hubble-space-telescope/",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014100/a014193/Discovery_Machine_WIDE_MP4.mp4",
+      "poster": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014100/a014193/Doc_Search.jpg",
+      "year": 2022,
+      "genres": [
+        "Documentary",
+        "Space",
+        "Science"
+      ],
+      "language": "English"
     }
   ]
 }
