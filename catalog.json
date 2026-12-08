@@ -41,56 +41,56 @@
       "type": "movie",
       "title": "Spring (2019)",
       "description": "A shepherd girl and her dog face ancient spirits.",
-      "credit": "Andy Goralczyk / Blender Foundation — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm — video unchanged; preview frame.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Spring_-_Blender_Open_Movie.webm/960px--Spring_-_Blender_Open_Movie.webm.jpg"
+      "credit": "Andy Goralczyk / Blender Foundation / Blender Studio • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0/ • https://studio.blender.org/projects/spring/ • Unchanged film; official preview.",
+      "url": "https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-804.mp4",
+      "poster": "https://studio.blender.org/files/public/thumbnail/ea/65/ea65feaacf95911f39844e2ea97e68b5_m.webp"
     },
     {
       "id": "coffee-run",
       "type": "movie",
       "title": "Coffee Run (2020)",
       "description": "An animated short about a hectic coffee-fueled journey.",
-      "credit": "Blender Foundation — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm — video unchanged; preview frame.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/960px--Coffee_Run_-_Blender_Open_Movie-full_movie.webm.jpg"
+      "credit": "Blender Foundation / Blender Studio • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0/ • https://studio.blender.org/projects/coffee-run/ • Unchanged film; official preview.",
+      "url": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-804.mp4",
+      "poster": "https://studio.blender.org/files/public/thumbnail/7a/43/7a43fa6b0bc44e62f1cbb21473800e07_m.webp"
     },
     {
       "id": "wing-it",
       "type": "movie",
       "title": "WING IT! (2023)",
       "description": "An animated comedy about an unexpected adventure.",
-      "credit": "Blender Studio — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — https://commons.wikimedia.org/wiki/File:WING_IT%21_-_Blender_Open_Movie-full_movie.webm — video unchanged; preview frame.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm/960px--WING_IT%21_-_Blender_Open_Movie-full_movie.webm.jpg"
+      "credit": "Blender Foundation / Blender Studio • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0/ • https://studio.blender.org/projects/wing-it/ • Unchanged film; official preview.",
+      "url": "https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4",
+      "poster": "https://studio.blender.org/files/public/thumbnail/c2/6d/c26d3b56aeb6bc9bf1ba6ee8e27b7ccd_m.webp"
     },
     {
       "id": "caminandes",
       "type": "series",
       "title": "Caminandes (2013–2016)",
       "description": "Three animated adventures of Koro the llama, grouped as Season 1 for this catalog.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/960px--Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.jpg",
-      "credit": "Llama Drama: Pablo Vazquez, Beorn Leonard, Francesco Siddi; music Jan Morgenstern, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ — https://commons.wikimedia.org/wiki/File:Caminandes-_Llama_Drama_-_Short_Movie.ogv (Wikimedia VP9 transcode) | Gran Dillama: caminandes.com / Pablo Vazquez, Beorn Leonard, Francesco Siddi; music Jan Morgenstern, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ — https://commons.wikimedia.org/wiki/File:Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm | Llamigos: Blender / Pablo Vazquez, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ — https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm",
+      "poster": "https://studio.blender.org/files/public/thumbnail/80/4b/804beb324d82e98db44d8308d9e6f495_m.webp",
+      "credit": "Pablo Vazquez, Beorn Leonard, Francesco Siddi / Blender; music Jan Morgenstern • E1 & E3: CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ • E2: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://caminandes.com/ • Films unchanged.",
       "episodes": [
         {
           "id": "caminandes-1",
           "title": "Llama Drama",
           "season": 1,
           "episode": 1,
-          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/Caminandes-_Llama_Drama_-_Short_Movie.ogv.480p.vp9.webm"
+          "url": "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4"
         },
         {
           "id": "caminandes-2",
           "title": "Gran Dillama",
           "season": 1,
           "episode": 2,
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm"
+          "url": "https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-1080.mp4"
         },
         {
           "id": "caminandes-3",
           "title": "Llamigos",
           "season": 1,
           "episode": 3,
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm"
+          "url": "https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-1080.mp4"
         }
       ]
     }
